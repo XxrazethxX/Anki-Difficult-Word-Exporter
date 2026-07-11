@@ -1,0 +1,33 @@
+{
+  "version": "0.1.0",
+  "ui_layout_version": 2,
+  "responsive_ui_applied": false,
+  "last_selected_deck": "Current Deck",
+  "include_subdecks": true,
+  "aggregation_mode": "note",
+  "card_template_selections": {},
+  "field_mappings": {},
+  "last_selected_preset": "needs_practice",
+  "difficulty_window": "last_30",
+  "custom_start_date": "",
+  "custom_end_date": "",
+  "review_types": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true
+  },
+  "advanced_filters": {},
+  "result_limit": 500,
+  "chatgpt_export_detail": "standard",
+  "chatgpt_include_source_ids": false,
+  "custom_presets": {},
+  "table_column_visibility": {},
+  "table_column_widths": {},
+  "table_header_state": "",
+  "advanced_filters_expanded": false,
+  "window_geometry": "",
+  "splitter_state": "",
+  "last_export_directory": "",
+  "profile_exclusions": {}
+}

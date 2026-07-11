@@ -10,7 +10,7 @@ The add-on is designed to be read-only against your Anki collection. It reads ca
 
 1. In Anki, open `Tools > Add-ons`.
 2. Click `Install from file...`.
-3. Choose `difficult_word_exporter.ankiaddon`.
+3. Choose `dist/difficult_word_exporter.ankiaddon`.
 4. Restart Anki.
 
 You can also install from source by copying the `difficult_word_exporter` folder into Anki's add-ons folder and restarting Anki.
@@ -53,6 +53,8 @@ Unmapped note types are skipped and reported after analysis.
 
 Changing a preset-controlled setting switches the preset label to `Custom`.
 
+Custom presets can be saved, updated, deleted, and managed from the Preset section. Built-in presets are protected.
+
 ## Statuses
 
 `Still Difficult`: the latest included review is Again or Hard.
@@ -73,6 +75,14 @@ Changing a preset-controlled setting switches the preset label to `Custom`.
 
 Use `Configure Card Templates...` to include or exclude specific templates.
 
+## Source Lookup and Explanations
+
+Each result includes a `Why Included` explanation and optional `Weakest Direction`, `Deck`, and `Source` columns.
+
+Use `Source...`, the result context menu, or `Ctrl+Enter` to open the source note in Anki's Browser. The source dialog shows note fields, note/card IDs, deck, note type, card state, template breakdown, and match reason. These source views are read-only and do not modify your collection.
+
+Double-clicking a result still opens Review History. Review History now also shows the match reason and per-template breakdown.
+
 ## Export Examples
 
 `Copy Words` and TXT export one cleaned word per line, deduplicating exact word strings while preserving order:
@@ -86,10 +96,10 @@ word three
 `Copy Detailed`, `Copy for ChatGPT`, and CSV preserve separate rows:
 
 ```text
-Word	Meaning	Status	Again	Hard	Good	Easy	Window Reviews	Lifetime Reviews	Good/Easy Streak	Recovery Days	Last Rating	Last Difficulty
+Word	Meaning	Why Included	Weakest Direction	Deck	Note Type	Status	Again	Hard	Good	Easy	Window Reviews	Lifetime Reviews	Good/Easy Streak	Recovery Days	Last Rating	Last Difficulty
 ```
 
-`Copy for ChatGPT` adds a short instruction header and tab-separated results. It does not call an API or open a browser.
+`Copy for ChatGPT` adds a context header with deck scope, aggregation mode, preset, window, review types, selected count, and status definitions. The Export Detail dropdown supports Words Only, Standard, and Full Context. Source IDs are excluded by default and can be enabled with `Include source IDs`.
 
 ## Troubleshooting
 
